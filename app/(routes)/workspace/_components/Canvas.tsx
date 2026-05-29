@@ -1,7 +1,7 @@
 "use client";
 import React, { useEffect, useRef, useState } from "react";
 import { Excalidraw, MainMenu, WelcomeScreen } from "@excalidraw/excalidraw";
-import { FILE } from "@/app/(routes)/dashboard_backup/_components/DashboardTable";
+import { FILE } from "@/app/(routes)/dashboard/_components/DashboardTable";
 import { useMutation } from "convex/react";
 import { api } from "@/convex/_generated/api";
 import { toast } from "sonner";

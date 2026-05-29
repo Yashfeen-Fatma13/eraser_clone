@@ -9,7 +9,7 @@ import WorkSpaceHeader from "../_components/WorkSpaceHeader";
 import dynamic from "next/dynamic";
 import { useConvex } from "convex/react";
 import { api } from "@/convex/_generated/api";
-import { FILE } from "@/app/(routes)/dashboard_backup/_components/DashboardTable";
+import { FILE } from "@/app/(routes)/dashboard/_components/DashboardTable";
 
 const Editor = dynamic(() => import("../_components/Editor"), {
   ssr: false,
